@@ -1,0 +1,20 @@
+[
+  {
+    "stage": "first judge metadata",
+    "outcome": "aborted because Arrow requested a logical footer larger than the per-request cap",
+    "source_body_bytes_before_abort_upper_bound": 65536,
+    "correction": "Split large logical reads into individual HTTP ranges of at most 512 KiB; the 8 MiB source cap remains. No outcome scoring occurred."
+  },
+  {
+    "stage": "judge_gpt_oss_20b first projection attempt",
+    "outcome": "connection reset; incomplete in-memory chunks not retained",
+    "source_body_bytes_before_abort_upper_bound": 8388608,
+    "correction": "Retain selected numeric column chunks on disk and reuse the resolved public CDN address. Same per-source/request caps. No outcome scoring occurred."
+  },
+  {
+    "stage": "accidental second acquire process invoked with unsupported --help",
+    "outcome": "stopped immediately after observing duplicate process; it read only cached projections and bounded numeric ranges",
+    "source_body_bytes_before_abort_upper_bound": 8388608,
+    "correction": "Add strict CLI argument parsing and a single-process lock before future acquisition. No outcome scoring occurred."
+  }
+]

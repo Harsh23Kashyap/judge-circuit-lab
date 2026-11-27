@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+sources/paper*
+sources/lmcircuit/
+sources/access-check/
+sources/viewer-feasibility/
+sources/projected/
+website/qa/
+website/dist/
+
+sources/range-cache/
+
+sources/acquisition.lock
+
+# Local build and acquisition working files
+sources/acquisition.lock

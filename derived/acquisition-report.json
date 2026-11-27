@@ -1,0 +1,73 @@
+{
+  "source_revision": "13ac79a58bb39ded101e1222f1bdb80dcfbe27f6",
+  "parquet_revision": "9d39570fbc36896b1bf7bc65cd556f78c490adbe",
+  "columns": [
+    "id",
+    "generator",
+    "difficulty",
+    "dag_type",
+    "without_gt.tool_selection.llm_score",
+    "without_gt.tool_selection.programmatic_score",
+    "without_gt.query_coverage.llm_score",
+    "without_gt.query_coverage.programmatic_score"
+  ],
+  "availability": {
+    "Prometheus-2-7B": {
+      "source_rows": 53619,
+      "complete_unique_keys": 53619,
+      "missing_or_incomplete_rows": 0,
+      "identical_duplicates": 0
+    },
+    "gpt-oss-20b": {
+      "source_rows": 53619,
+      "complete_unique_keys": 51968,
+      "missing_or_incomplete_rows": 1651,
+      "identical_duplicates": 0
+    },
+    "gpt-oss-120b": {
+      "source_rows": 52812,
+      "complete_unique_keys": 51285,
+      "missing_or_incomplete_rows": 1527,
+      "identical_duplicates": 0
+    },
+    "QwQ-32B": {
+      "source_rows": 51812,
+      "complete_unique_keys": 50344,
+      "missing_or_incomplete_rows": 1468,
+      "identical_duplicates": 0
+    },
+    "Gemini-2.5-Pro": {
+      "source_rows": 53354,
+      "complete_unique_keys": 51678,
+      "missing_or_incomplete_rows": 1676,
+      "identical_duplicates": 0
+    },
+    "GPT-5.4": {
+      "source_rows": 53619,
+      "complete_unique_keys": 51968,
+      "missing_or_incomplete_rows": 1651,
+      "identical_duplicates": 0
+    },
+    "Claude-Sonnet-4.5": {
+      "source_rows": 53619,
+      "complete_unique_keys": 51968,
+      "missing_or_incomplete_rows": 1651,
+      "identical_duplicates": 0
+    }
+  },
+  "eligible_base_ids": 3808,
+  "frozen_base_ids": 1000,
+  "paired_items": 21776,
+  "split_base_ids": {
+    "train": 600,
+    "development": 200,
+    "test": 200
+  },
+  "source_body_bytes": 41701916,
+  "frozen_ids_sha256": "a2121c9e403778dc5de146bbada889d8afb348837b31fd5d774dad950126c98f",
+  "paired_rows_sha256": "6dd0ce4be0d9ca83b8df525d0048d44df44c140fd7ad865bcb07348be888cb9b",
+  "outcome_scoring_performed": false,
+  "projection_transfer_including_abort_bounds": 58544668,
+  "projection_transfer_cap_bytes": 58720256,
+  "preliminary_metadata_probe_separate": true
+}
