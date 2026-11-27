@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#eef0ed" />
+    <meta
+      name="description"
+      content="A CPU study of finite judge circuits, conservative query decisions and saved AgentJudgeBench verdicts. Inspect the paths and the measured tradeoffs."
+    />
+    <title>Judge Circuit Lab · Harsh Kashyap</title>
+    <link
+      rel="preload"
+      href="fonts/hanken-grotesk/hanken-grotesk-normal-100-900-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      /* STYLE */
+    </style>
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#workbench">Skip to circuit lab</a>
+    <main id="ui-content">
+      <header class="masthead">
+        <a class="wordmark" href="#top"
+          ><svg viewBox="0 0 30 30" aria-hidden="true">
+            <path d="M2 15h8m0 0 8-9h10m-18 9 8 9h10" />
+            <circle cx="10" cy="15" r="3" />
+            <circle cx="18" cy="6" r="2" />
+            <circle cx="18" cy="24" r="2" /></svg
+          >Judge Circuit Lab</a
+        >
+        <nav aria-label="Page">
+          <a href="#workbench">Try a circuit</a
+          ><a href="#results">Measured results</a><a href="#method">Method</a>
+        </nav>
+        <button id="motion" class="text-button" aria-pressed="true">
+          Motion on
+        </button>
+      </header>
+      <section id="top" class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">A saved-verdict experiment</p>
+          <h1 id="hero-title">Ask the next judge.<br />Or stop here.</h1>
+          <p class="lede">
+            Seven judges can disagree. A circuit decides whose verdict to reveal
+            next, and when the evidence is enough.
+          </p>
+          <a href="#workbench" class="primary-link"
+            >Follow a real saved path
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+          ></a>
+          <p class="hero-note">
+            Finite dynamic programming from
+            <a href="https://arxiv.org/abs/2610.30076"
+              >Circuits of LLM Classifiers</a
+            >. An independent empirical application, with its limitations
+            exposed.
+          </p>
+        </div>
+        <figure class="hero-figure">
+          <svg
+            id="hero-circuit"
+            viewBox="0 0 640 460"
+            role="img"
+            aria-label="A query circuit branches through observed zero and one verdicts, then stops at a predicted label"
+          >
+            <defs>
+              <marker
+                id="arrow"
+                markerWidth="6"
+                markerHeight="6"
+                refX="5"
+                refY="3"
+                orient="auto"
+              >
+                <path d="M0 0 6 3 0 6" fill="currentColor" />
+              </marker>
+            </defs>
+            <g class="circuit-ghost">
+              <path
+                d="M80 230C140 230 140 100 220 100M80 230C140 230 140 350 220 350M220 100C290 100 310 55 380 55M220 100C290 100 310 205 380 205M220 350C290 350 310 280 380 280M220 350C290 350 310 415 380 415M380 205C460 205 450 150 540 150M380 205C460 205 450 300 540 300"
+              />
+            </g>
+            <path
+              class="hero-route"
+              d="M80 230C140 230 140 100 220 100C290 100 310 205 380 205C460 205 450 300 540 300"
+            />
+            <g class="circuit-nodes">
+              <circle cx="80" cy="230" r="24" />
+              <circle cx="220" cy="100" r="28" />
+              <circle cx="220" cy="350" r="22" />
+              <circle cx="380" cy="55" r="16" />
+              <circle cx="380" cy="205" r="28" />
+              <circle cx="380" cy="280" r="16" />
+              <circle cx="380" cy="415" r="16" />
+              <rect x="504" y="126" width="72" height="48" rx="12" />
+              <rect
+                class="route-stop"
+                x="504"
+                y="276"
+                width="72"
+                height="48"
+                rx="12"
+              />
+            </g>
+            <g class="circuit-labels">
+              <text x="80" y="235">?</text>
+              <text x="220" y="105">J₁</text>
+              <text x="220" y="355">J₂</text>
+              <text x="380" y="210">J₄</text>
+              <text x="540" y="156">0</text>
+              <text x="540" y="306">1</text>
+              <text class="edge-label" x="145" y="132">observe 1</text>
+              <text class="edge-label" x="300" y="137">observe 0</text>
+              <text class="edge-label" x="455" y="260">stop</text>
+            </g>
+          </svg>
+          <figcaption>
+            Query, observe, update, stop. This diagram explains the mechanism;
+            the workbench below replays measured paths.
+          </figcaption>
+          <button id="replay-hero" class="text-button">Replay diagram</button>
+        </figure>
+      </section>
+      <section class="scope-band" aria-label="Study scope">
+        <p><strong>1,000</strong><span>base request groups</span></p>
+        <p><strong>7</strong><span>saved judges</span></p>
+        <p><strong>2</strong><span>fixed criteria</span></p>
+        <p class="scope-text">
+          600 train / 200 development / 200 test<br />Every variant stays with
+          its base request.
+        </p>
+      </section>
+      <section id="workbench" class="section" aria-labelledby="lab-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Application / saved path replay</p>
+            <h2 id="lab-title">Where does the next verdict go?</h2>
+          </div>
+          <p>
+            No models run here. Select a policy, then reveal only the judges it
+            actually requested.
+          </p>
+        </div>
+        <div class="lab-shell">
+          <div class="control-rail" role="group" aria-label="Circuit controls">
+            <fieldset>
+              <legend>Criterion</legend>
+              <div id="task-controls" class="stack-toggle"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Policy</legend>
+              <div id="method-controls" class="stack-toggle"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Development mean budget</legend>
+              <div id="budget-controls" class="budget-grid"></div>
+              <p class="small">
+                Recorded verdicts per criterion. An individual path can be
+                longer than the mean.
+              </p>
+            </fieldset>
+            <label class="check"
+              ><input id="selective" type="checkbox" />Allow the shared abstain
+              action</label
+            ><label class="check"
+              ><input id="only-changes" type="checkbox" />Only changed
+              predictions at budget 2</label
+            ><label for="case-search">Find a saved request</label
+            ><input
+              id="case-search"
+              type="search"
+              placeholder="Group ID or generator"
+            />
+            <p id="case-count" class="small" aria-live="polite"></p>
+            <div
+              id="case-list"
+              class="case-list"
+              role="group"
+              aria-label="Saved test requests"
+            ></div>
+          </div>
+          <div class="circuit-stage">
+            <div class="case-heading">
+              <div>
+                <p id="case-meta" class="eyebrow"></p>
+                <h3 id="case-title"></h3>
+                <p id="case-purpose" class="small"></p>
+              </div>
+              <span id="mode-label" class="quiet-tag">Saved test output</span>
+            </div>
+            <div class="transport">
+              <button id="previous" aria-label="Previous observation">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m14 6-6 6 6 6" />
+                </svg></button
+              ><button id="play">Play path</button
+              ><button id="next" aria-label="Next observation">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m10 6 6 6-6 6" />
+                </svg></button
+              ><button id="restart" class="text-button">Restart</button
+              ><output id="step-status"></output>
+            </div>
+            <div
+              id="path-region"
+              class="path-region"
+              role="group"
+              aria-label="Queried judges; scroll horizontally if needed"
+            >
+              <svg id="path-figure" viewBox="0 0 800 240" role="img"></svg>
+            </div>
+            <div class="stage-readout">
+              <div>
+                <p class="small">Verdicts revealed</p>
+                <strong id="revealed">0</strong>
+              </div>
+              <div>
+                <p class="small">Nominal belief of label 1</p>
+                <strong id="belief">—</strong>
+              </div>
+              <div class="outcome-block">
+                <p class="small">Circuit decision</p>
+                <strong id="outcome">Waiting</strong
+                ><span id="reference"></span>
+              </div>
+            </div>
+            <p
+              id="path-explanation"
+              class="path-explanation"
+              aria-live="polite"
+            ></p>
+            <details>
+              <summary>Observed verdicts and saved record</summary>
+              <div id="record-detail"></div>
+            </details>
+            <p class="small boundary">
+              Source text was excluded from this numeric projection. Group IDs
+              and the recorded verdicts remain auditable. The reference is a
+              programmatic benchmark label, not a new human assessment.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        id="results"
+        class="section results-section"
+        aria-labelledby="results-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Untouched test groups</p>
+            <h2 id="results-title">Did caution earn its cost?</h2>
+          </div>
+          <p id="result-lede"></p>
+        </div>
+        <div class="finding-strip" id="primary-finding"></div>
+        <p id="decision-audit" class="audit-note"></p>
+        <figure class="frontier">
+          <div class="figure-heading">
+            <h3>Accuracy for a mean verdict budget</h3>
+            <div class="chart-legend">
+              <span class="nominal-key">Nominal circuit</span
+              ><span class="robust-key">Conservative extension</span
+              ><span class="fixed-key">Fixed order</span>
+            </div>
+          </div>
+          <div
+            class="chart-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Accuracy and cost chart; scroll horizontally on a narrow screen"
+          >
+            <svg id="frontier-chart" viewBox="0 0 1000 430" role="img"></svg>
+          </div>
+          <figcaption>
+            Points are chosen on development data, then measured on test.
+            Horizontal positions show realized test cost. Connecting lines guide
+            the eye and do not imply an attainable mixture.
+          </figcaption>
+        </figure>
+        <details>
+          <summary>Exact operating points and reference judges</summary>
+          <div
+            id="frontier-table"
+            class="table-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Operating point table"
+          ></div>
+        </details>
+        <div class="result-pair">
+          <figure>
+            <h3>Where the primary comparison changes</h3>
+            <div
+              class="chart-scroll"
+              tabindex="0"
+              role="region"
+              aria-label="Difficulty slice chart; scroll horizontally on a narrow screen"
+            >
+              <svg id="slice-chart" viewBox="0 0 680 440" role="img"></svg>
+            </div>
+            <figcaption>
+              Budget 2. Criterion × difficulty slices, with the predeclared
+              eligibility rule.
+            </figcaption>
+            <details>
+              <summary>Slice counts and exact values</summary>
+              <div
+                id="slice-table"
+                class="table-scroll"
+                tabindex="0"
+                role="region"
+                aria-label="Subgroup table"
+              ></div>
+            </details>
+          </figure>
+          <figure>
+            <h3>Judges that make similar errors</h3>
+            <div
+              class="chart-scroll"
+              tabindex="0"
+              role="region"
+              aria-label="Error correlation chart; scroll horizontally on a narrow screen"
+            >
+              <svg
+                id="correlation-chart"
+                viewBox="0 0 680 440"
+                role="img"
+              ></svg>
+            </div>
+            <figcaption>
+              Descriptive test error correlation. Agreement can reflect shared
+              errors; it is not independent evidence.
+            </figcaption>
+            <details>
+              <summary>Correlation values</summary>
+              <div
+                id="correlation-table"
+                class="table-scroll"
+                tabindex="0"
+                role="region"
+                aria-label="Error correlation table"
+              ></div>
+            </details>
+          </figure>
+        </div>
+        <details>
+          <summary>Abstention, shifted mixtures and cost stress</summary>
+          <div id="stress-details"></div>
+        </details>
+      </section>
+      <section
+        id="method"
+        class="section method-section"
+        aria-labelledby="method-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">What was implemented</p>
+            <h2 id="method-title">A smaller circuit, made inspectable.</h2>
+          </div>
+          <p>
+            The finite query/stop recurrence is reproduced. The paper’s neural
+            belief model and full benchmark frontier are outside this study.
+          </p>
+        </div>
+        <div class="method-flow">
+          <div>
+            <span>Fit</span><strong>Empirical joint belief</strong>
+            <p>
+              Training counts over the reference label and seven-bit judge
+              pattern, separately for each criterion.
+            </p>
+          </div>
+          <svg viewBox="0 0 60 24" aria-hidden="true">
+            <path d="M3 12h50m-8-7 8 7-8 7" />
+          </svg>
+          <div>
+            <span>Select</span><strong>Development only</strong>
+            <p>
+              Smoothing, ambiguity and budget operating points are fixed before
+              test replay.
+            </p>
+          </div>
+          <svg viewBox="0 0 60 24" aria-hidden="true">
+            <path d="M3 12h50m-8-7 8 7-8 7" />
+          </svg>
+          <div>
+            <span>Replay</span><strong>One verdict at a time</strong>
+            <p>
+              The policy sees a criterion and requested observations. Test
+              reference labels only enter the metrics.
+            </p>
+          </div>
+        </div>
+        <details open>
+          <summary>What the conservative extension changes</summary>
+          <p>
+            Thirty-two whole-training-group bootstrap beliefs form an empirical
+            ambiguity set, together with the nominal model. The extension
+            considers the worst stopping and continuation risks in that set at
+            each state. It may ask a different judge or stop at a different
+            point. This is an empirical stress method, not a calibrated safety
+            guarantee.
+          </p>
+        </details>
+        <details>
+          <summary>Fair comparison and success criteria</summary>
+          <p>
+            The nominal circuit, fixed-order cascade and conservative circuit
+            share the same train/development/test groups, belief family, cost
+            units and lambda grid. Fixed judge order is selected on training
+            data. The extension succeeds only if the budget-2 worst eligible
+            difficulty slice gains at least 1 percentage point, macro balanced
+            accuracy loses at most 1 point, and mean test cost stays at or below
+            2.1 verdict units. Negative results are retained.
+          </p>
+        </details>
+        <details>
+          <summary>Limits that change how to read the result</summary>
+          <ul>
+            <li>
+              The prompt-conditioned neural belief and embeddings are omitted. A
+              task-level empirical belief cannot use the text of a new request.
+            </li>
+            <li>
+              These are saved model outputs. No live agent, latency, billing or
+              deployment reliability is measured.
+            </li>
+            <li>
+              A criterion-specific verdict unit differs from a physical judge
+              call, which can emit several criteria. It is not a dollar
+              estimate.
+            </li>
+            <li>
+              Only two criteria, seven judges and 1,000 deterministically
+              selected base groups are studied. GPT-5.4 generator variants are
+              excluded because it is also a judge.
+            </li>
+            <li>
+              The separate raw generator files were not downloaded. The
+              numerical join checks all seven judges’ programmatic reference
+              agreement, not the full upstream loader’s generator-row check.
+            </li>
+            <li>
+              Bootstrap intervals describe these test groups.
+              Difficulty/generator stress reweights observed populations and
+              does not establish unseen-model generalization.
+            </li>
+          </ul>
+        </details>
+        <div class="source-links">
+          <a href="https://arxiv.org/abs/2610.30076">Paper</a
+          ><a href="https://github.com/hskhalaf/lmcircuit"
+            >Original implementation</a
+          ><a
+            href="https://huggingface.co/datasets/ServiceNow-AI/AgentJudgeBench"
+            >Released dataset</a
+          ><a href="https://github.com/Harsh23Kashyap/judge-circuit-lab"
+            >Code, protocol and results</a
+          ><a href="summary.json">Saved summary JSON</a>
+        </div>
+      </section>
+      <footer>
+        <p>Judge Circuit Lab <span>Harsh Kashyap</span></p>
+        <p>
+          Independent reduced study · Saved evidence and exact scope in the
+          repository
+        </p>
+      </footer>
+    </main>
+    <!-- EDITOR -->
+    <noscript
+      ><p class="noscript">
+        JavaScript enables the saved-data application and charts. The study
+        scope and methods remain readable above.
+      </p></noscript
+    >
+  </body>
+</html>
