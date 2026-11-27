@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "paired_items": 21776,
+  "test_items": 4306,
+  "saved_predictions_recounted": 266972,
+  "operating_points_and_references": 62,
+  "independent_metric_implementation": true,
+  "source_projection_reparsed": false,
+  "scope": "Saved-data invariants, group split, cost/state/path and headline metric recount; independent DP toy tests run separately."
+}

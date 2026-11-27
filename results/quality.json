@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-28",
+  "scientific_tests": 11,
+  "independent_saved_prediction_recount": 266972,
+  "browser": "CUA Chrome and parent native in-app browser",
+  "controls_tested": 84,
+  "viewport_widths": [
+    1440,
+    768,
+    390
+  ],
+  "phone_200_percent_document_overflow": false,
+  "axe": {
+    "version": "4.10.3",
+    "violations": 0,
+    "passes": 42,
+    "manual_contrast_nodes": 115,
+    "tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21aa",
+      "best-practice"
+    ]
+  },
+  "main_text_palette_min_contrast": 4.976,
+  "native_speech_tested": false,
+  "all_rich_text_commands_tested": false,
+  "performance": {
+    "status": "not yet observed on hosted site"
+  },
+  "artifact_sha256": {
+    "website/app.js": "db91b8b0bcf0bf197b6abfb2eba0028330adaa56d613e54a5724b4fe11bf7d31",
+    "website/style.css": "339053030bb6659ab01f0c29034ff2c8ee304cc1a18a93dc383e6ff530cd6759",
+    "website/template.html": "e2b7f1909e756adab0e63119f31d17773a2894b72eeeb09ff18d7c4475fb70f4",
+    "website/editor.html": "b0cf2e6adb28773342be7485171fa0a3ada36996f88a1ebe726f4ece1f8101e7",
+    "results/summary.json": "55157a5300ac2acc871f8cdd1d2bd13ebae01551dccc12666b02874622b97553",
+    "results/test-predictions.json": "271fa533648fbc47581d3d31ca7c1f3110d69836ea3930eb2d927642797b6c68"
+  }
+}

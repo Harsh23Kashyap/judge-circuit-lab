@@ -1,0 +1,13 @@
+# Validation evidence
+
+Scientific run: 28 November 2026. Runtime of the saved CPU analysis was 4.547 seconds on this machine; this includes fitting, DP, selection, replay, bootstrap summaries and serialization. It is not live judge latency or an isolated policy-decision benchmark.
+
+- **11 unit tests pass.** A separate pure-Python recursive implementation agrees with the vectorized finite DP for every state of 1–3-judge random models, fixed/adaptive order, ordinary/shared-abstain stopping, varied lambda and unequal costs. Tests also cover stopping ties, infinite penalty, nominal inclusion, hidden unrequested outputs, invalid verdicts/costs, a duplicated judge, group-bootstrap arithmetic and development budget selection.
+- **Independent saved-result recount passes.** `src/validate_results.py` does not import the study metric implementation. It checks 1,000 unique base IDs and 600/200/200 group splits, all 21,776 paired item identities/thresholds, and 266,972 saved predictions across 62 circuit operating points/reference variants. It independently recomputes coverage, costs, accuracy, retained accuracy, macro criterion BA, eligible worst-slice BA, the primary differences and the combined success claim.
+- Every saved policy path has unique valid judge indices. Cost equals path length. A final ternary state uses only requested answers. Development operating points meet their development budgets. Source/data/selection/prediction hashes are checked.
+- The acquisition ledger records all seven successful numeric projections. Successful response bodies total 41,701,916 bytes; including conservative upper bounds for stopped attempts gives 58,544,668 bytes, below the frozen aggregate cap of 58,720,256 bytes (56 MiB). The preliminary feasibility footer probe is separately recorded. No whole-file/bulk fallback was used.
+- A read-only peer reviewed all eight protocol/core/test files through EOF before results were reported. No must-fix leakage, grouping, recurrence or selection issue was found. The review's nominal-posterior reporting caveat is now explicit in the summary, findings and application.
+
+The independent result validator does not re-download/reparse source Parquet, independently re-label programmatic ground truth, or reproduce the original neural model. It checks the saved projection's invariants and analysis outputs. Source-authority and upstream-loader differences remain in SOURCE_COVERAGE.md.
+
+Browser/accessibility/performance validation is recorded separately in `website/UI-REVIEW.md` and `results/quality.json` once observed. Native screen-reader testing is not implied by an automated accessibility scan or a DOM/keyboard audit.

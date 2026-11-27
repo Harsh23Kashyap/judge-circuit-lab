@@ -1,0 +1,32 @@
+nominal: development candidates recorded
+fixed_order: development candidates recorded
+conservative: development candidates recorded
+nominal_selective: development candidates recorded
+fixed_order_selective: development candidates recorded
+conservative_selective: development candidates recorded
+{
+  "splits": {
+    "train": {
+      "base_ids": 600,
+      "items": 13124
+    },
+    "development": {
+      "base_ids": 200,
+      "items": 4346
+    },
+    "test": {
+      "base_ids": 200,
+      "items": 4306
+    }
+  },
+  "primary_delta": {
+    "macro_ba": 0.0015921141696750851,
+    "worst_difficulty_ba": 0.005050505050504972
+  },
+  "success_conditions": {
+    "worst_slice_gain_at_least_1pp": false,
+    "macro_loss_at_most_1pp": true,
+    "test_mean_cost_at_most_2_1": true
+  },
+  "runtime_seconds": 4.546670750001795
+}

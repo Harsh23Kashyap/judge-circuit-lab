@@ -1,0 +1,3119 @@
+{
+  "alpha": 0.5,
+  "alpha_candidates": [
+    {
+      "alpha": 0.25,
+      "development_joint_nll": 2.557053055904562
+    },
+    {
+      "alpha": 0.5,
+      "development_joint_nll": 2.5563203280012714
+    },
+    {
+      "alpha": 1,
+      "development_joint_nll": 2.55947794364086
+    },
+    {
+      "alpha": 2,
+      "development_joint_nll": 2.571728624969437
+    }
+  ],
+  "training_class_weights": [
+    [
+      1.4627730717788676,
+      0.7596665894883075
+    ],
+    [
+      2.116774193548387,
+      0.6546288906624103
+    ]
+  ],
+  "judge_order_training_only": [
+    5,
+    4,
+    6,
+    3,
+    1,
+    2,
+    0
+  ],
+  "training_judge_scores": [
+    {
+      "judge": 0,
+      "training_macro_ba": 0.5708872592659587
+    },
+    {
+      "judge": 1,
+      "training_macro_ba": 0.6443602379115921
+    },
+    {
+      "judge": 2,
+      "training_macro_ba": 0.643221343587692
+    },
+    {
+      "judge": 3,
+      "training_macro_ba": 0.6543230914598004
+    },
+    {
+      "judge": 4,
+      "training_macro_ba": 0.685050799106619
+    },
+    {
+      "judge": 5,
+      "training_macro_ba": 0.736186226037491
+    },
+    {
+      "judge": 6,
+      "training_macro_ba": 0.6816899790187216
+    }
+  ],
+  "selected": {
+    "nominal": [
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935,
+        "budget": 0
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552,
+        "budget": 0.5
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274,
+        "budget": 1
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0,
+        "development_macro_ba": 0.76888337095572,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24366025950958428,
+        "budget": 2
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.7808597426109918,
+        "development_mean_cost": 2.6320754716981134,
+        "development_weighted_loss": 0.23085054205197245,
+        "budget": 3
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477,
+        "budget": 5
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477,
+        "budget": 7
+      }
+    ],
+    "fixed_order": [
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935,
+        "budget": 0
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552,
+        "budget": 0.5
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274,
+        "budget": 1
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0,
+        "development_macro_ba": 0.76888337095572,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24366025950958428,
+        "budget": 2
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726,
+        "budget": 3
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.7883465972014003,
+        "development_mean_cost": 4.240681086056144,
+        "development_weighted_loss": 0.22257954459994472,
+        "budget": 5
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.7883465972014003,
+        "development_mean_cost": 4.240681086056144,
+        "development_weighted_loss": 0.22257954459994472,
+        "budget": 7
+      }
+    ],
+    "conservative": [
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935,
+        "budget": 0
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0.25,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552,
+        "budget": 0.5
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274,
+        "budget": 1
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7671424188138283,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24551795208859553,
+        "budget": 2
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7805733490400237,
+        "development_mean_cost": 2.6046939714680164,
+        "development_weighted_loss": 0.23111661896402114,
+        "budget": 3
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763,
+        "budget": 5
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763,
+        "budget": 7
+      }
+    ],
+    "nominal_selective": [
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25,
+        "budget": 0
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25,
+        "budget": 0.5
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0,
+        "development_macro_ba": 0.3804607626416137,
+        "development_mean_cost": 0.9139438564196962,
+        "development_weighted_loss": 0.21107072710929395,
+        "budget": 1
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.4819438556195401,
+        "development_mean_cost": 1.8354809019788312,
+        "development_weighted_loss": 0.18816283940995418,
+        "budget": 2
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.46157853831273343,
+        "development_mean_cost": 2.310400368154625,
+        "development_weighted_loss": 0.18692220338002266,
+        "budget": 3
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.47360838256206217,
+        "development_mean_cost": 3.58697653014266,
+        "development_weighted_loss": 0.1824260779875986,
+        "budget": 5
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.47360838256206217,
+        "development_mean_cost": 3.58697653014266,
+        "development_weighted_loss": 0.1824260779875986,
+        "budget": 7
+      }
+    ],
+    "fixed_order_selective": [
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25,
+        "budget": 0
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25,
+        "budget": 0.5
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0,
+        "development_macro_ba": 0.35773348991434095,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.21187670807940195,
+        "budget": 1
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.46301597498953184,
+        "development_mean_cost": 1.5501610676484123,
+        "development_weighted_loss": 0.1956919473191831,
+        "budget": 2
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.4709065440559511,
+        "development_mean_cost": 2.824206166589968,
+        "development_weighted_loss": 0.18529180657379873,
+        "budget": 3
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0,
+        "development_macro_ba": 0.4581886073018614,
+        "development_mean_cost": 4.036815462494247,
+        "development_weighted_loss": 0.18452572461275685,
+        "budget": 5
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0,
+        "development_macro_ba": 0.46490831371764013,
+        "development_mean_cost": 5.3462954440865165,
+        "development_weighted_loss": 0.1842167466837653,
+        "budget": 7
+      }
+    ],
+    "conservative_selective": [
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25,
+        "budget": 0
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25,
+        "budget": 0.5
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0.25,
+        "development_macro_ba": 0.3804607626416137,
+        "development_mean_cost": 0.9139438564196962,
+        "development_weighted_loss": 0.21107072710929395,
+        "budget": 1
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4819438556195401,
+        "development_mean_cost": 1.8354809019788312,
+        "development_weighted_loss": 0.18816283940995418,
+        "budget": 2
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4738891443733395,
+        "development_mean_cost": 2.1946617579383343,
+        "development_weighted_loss": 0.18691623519102096,
+        "budget": 3
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45675634515420027,
+        "development_mean_cost": 3.864242982052462,
+        "development_weighted_loss": 0.18445456543619798,
+        "budget": 5
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45675634515420027,
+        "development_mean_cost": 3.864242982052462,
+        "development_weighted_loss": 0.18445456543619798,
+        "budget": 7
+      }
+    ]
+  },
+  "candidates": {
+    "nominal": [
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 6.078462954440865,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.686838472158306,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.686838472158306,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.686838472158306,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.686838472158306,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.7870956761366494,
+        "development_mean_cost": 4.306488725264611,
+        "development_weighted_loss": 0.22385492567873477
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0,
+        "development_macro_ba": 0.7867917247688683,
+        "development_mean_cost": 4.295674183156926,
+        "development_weighted_loss": 0.22415618149588268
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.7867917247688683,
+        "development_mean_cost": 4.295674183156926,
+        "development_weighted_loss": 0.22415618149588268
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.7868058547194878,
+        "development_mean_cost": 3.443166129774505,
+        "development_weighted_loss": 0.22431978396828775
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0,
+        "development_macro_ba": 0.7844180423394242,
+        "development_mean_cost": 3.039116428900138,
+        "development_weighted_loss": 0.22698638874505617
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.7808597426109918,
+        "development_mean_cost": 2.6320754716981134,
+        "development_weighted_loss": 0.23085054205197245
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0,
+        "development_macro_ba": 0.7805557912432106,
+        "development_mean_cost": 2.6219512195121952,
+        "development_weighted_loss": 0.23115179786912035
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.228485964104924,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0,
+        "development_macro_ba": 0.76888337095572,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24366025950958428
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      }
+    ],
+    "fixed_order": [
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0,
+        "development_macro_ba": 0.7866397490849777,
+        "development_mean_cost": 4.806028531983433,
+        "development_weighted_loss": 0.22430680940445663
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.7883465972014003,
+        "development_mean_cost": 4.240681086056144,
+        "development_weighted_loss": 0.22257954459994472
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0,
+        "development_macro_ba": 0.7883465972014003,
+        "development_mean_cost": 4.240681086056144,
+        "development_weighted_loss": 0.22257954459994472
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.7883465972014003,
+        "development_mean_cost": 4.240681086056144,
+        "development_weighted_loss": 0.22257954459994472
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.7883465972014003,
+        "development_mean_cost": 4.240681086056144,
+        "development_weighted_loss": 0.22257954459994472
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0,
+        "development_macro_ba": 0.7831003219340618,
+        "development_mean_cost": 3.4353428439944778,
+        "development_weighted_loss": 0.2282883761952146
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0,
+        "development_macro_ba": 0.76888337095572,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24366025950958428
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      }
+    ],
+    "conservative": [
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7873003252109794,
+        "development_mean_cost": 4.587436723423838,
+        "development_weighted_loss": 0.22359876105486318
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7883817127950266,
+        "development_mean_cost": 4.227335480901979,
+        "development_weighted_loss": 0.2225091867897463
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7883817127950266,
+        "development_mean_cost": 4.227335480901979,
+        "development_weighted_loss": 0.2225091867897463
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7883817127950266,
+        "development_mean_cost": 4.227335480901979,
+        "development_weighted_loss": 0.2225091867897463
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7883817127950266,
+        "development_mean_cost": 4.227335480901979,
+        "development_weighted_loss": 0.2225091867897463
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0.25,
+        "development_macro_ba": 0.788229737111136,
+        "development_mean_cost": 4.220432581684308,
+        "development_weighted_loss": 0.22265981469832027
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7865194611485199,
+        "development_mean_cost": 3.4167050161067647,
+        "development_weighted_loss": 0.22458586088033647
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7865194611485199,
+        "development_mean_cost": 3.4167050161067647,
+        "development_weighted_loss": 0.22458586088033647
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7827788127694675,
+        "development_mean_cost": 3.0131155085135757,
+        "development_weighted_loss": 0.22862481091746173
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7805733490400237,
+        "development_mean_cost": 2.6046939714680164,
+        "development_weighted_loss": 0.23111661896402114
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7671424188138283,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24551795208859553
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0.25,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0.25,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.25,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7886214774629827,
+        "development_mean_cost": 4.191900598251266,
+        "development_weighted_loss": 0.2221826643556763
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0.5,
+        "development_macro_ba": 0.788025088036806,
+        "development_mean_cost": 3.8232857800276117,
+        "development_weighted_loss": 0.22291597932219182
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7865194611485199,
+        "development_mean_cost": 3.4167050161067647,
+        "development_weighted_loss": 0.22458586088033647
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7865194611485199,
+        "development_mean_cost": 3.4167050161067647,
+        "development_weighted_loss": 0.22458586088033647
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7827788127694675,
+        "development_mean_cost": 3.0131155085135757,
+        "development_weighted_loss": 0.22862481091746173
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7805733490400237,
+        "development_mean_cost": 2.6046939714680164,
+        "development_weighted_loss": 0.23111661896402114
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7671424188138283,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24551795208859553
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0.5,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0.5,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0.5,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0.5,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0.5,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0.5,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0.5,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.5,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 1,
+        "development_macro_ba": 0.7877738100594642,
+        "development_mean_cost": 4.215830648872527,
+        "development_weighted_loss": 0.22311169842404213
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 1,
+        "development_macro_ba": 0.788025088036806,
+        "development_mean_cost": 3.8223653934652555,
+        "development_weighted_loss": 0.22291597932219182
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 1,
+        "development_macro_ba": 0.7865194611485199,
+        "development_mean_cost": 3.4187758858720665,
+        "development_weighted_loss": 0.22458586088033647
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 1,
+        "development_macro_ba": 0.7865194611485199,
+        "development_mean_cost": 3.4187758858720665,
+        "development_weighted_loss": 0.22458586088033647
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 1,
+        "development_macro_ba": 0.7827788127694675,
+        "development_mean_cost": 3.0131155085135757,
+        "development_weighted_loss": 0.22862481091746173
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 1,
+        "development_macro_ba": 0.7827788127694675,
+        "development_mean_cost": 3.0131155085135757,
+        "development_weighted_loss": 0.22862481091746173
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 1,
+        "development_macro_ba": 0.7805733490400237,
+        "development_mean_cost": 2.6046939714680164,
+        "development_weighted_loss": 0.23111661896402114
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 1,
+        "development_macro_ba": 0.7753765290160761,
+        "development_mean_cost": 2.227565577542568,
+        "development_weighted_loss": 0.2366051112352726
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 1,
+        "development_macro_ba": 0.7671424188138283,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24551795208859553
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 1,
+        "development_macro_ba": 0.7671424188138283,
+        "development_mean_cost": 1.8150023009664058,
+        "development_weighted_loss": 0.24551795208859553
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 1,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 1,
+        "development_macro_ba": 0.7556617295814023,
+        "development_mean_cost": 1.3923147722043259,
+        "development_weighted_loss": 0.25795836707907416
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 1,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 1,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 1,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 1,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 1,
+        "development_macro_ba": 0.7361259462158318,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.27817418727843274
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 1,
+        "development_macro_ba": 0.6402810398821037,
+        "development_mean_cost": 0.5,
+        "development_weighted_loss": 0.3517698450871552
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 1,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 1,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 1,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 1,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 1,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 1,
+        "development_macro_ba": 0.5,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.4874292267206935
+      }
+    ],
+    "nominal_selective": [
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0,
+        "development_macro_ba": 0.4634878591721856,
+        "development_mean_cost": 6.675793833410032,
+        "development_weighted_loss": 0.18438931916420712
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0,
+        "development_macro_ba": 0.4619292556809138,
+        "development_mean_cost": 4.9190059825126555,
+        "development_weighted_loss": 0.1845596673948817
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.4619292556809138,
+        "development_mean_cost": 4.9190059825126555,
+        "development_weighted_loss": 0.1845596673948817
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0,
+        "development_macro_ba": 0.46334971022636834,
+        "development_mean_cost": 4.855269213069489,
+        "development_weighted_loss": 0.18438709491443991
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0,
+        "development_macro_ba": 0.46147938603684213,
+        "development_mean_cost": 4.451449608835711,
+        "development_weighted_loss": 0.18473223987532347
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0,
+        "development_macro_ba": 0.46147938603684213,
+        "development_mean_cost": 4.451449608835711,
+        "development_weighted_loss": 0.18473223987532347
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0,
+        "development_macro_ba": 0.459609061847316,
+        "development_mean_cost": 4.035204786010124,
+        "development_weighted_loss": 0.18472556712602184
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.459609061847316,
+        "development_mean_cost": 4.035204786010124,
+        "development_weighted_loss": 0.18472556712602184
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0,
+        "development_macro_ba": 0.4731348977135773,
+        "development_mean_cost": 3.7259549010584445,
+        "development_weighted_loss": 0.18304222463830602
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0,
+        "development_macro_ba": 0.4745553522590319,
+        "development_mean_cost": 3.610906580763921,
+        "development_weighted_loss": 0.18259034091258416
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.47360838256206217,
+        "development_mean_cost": 3.58697653014266,
+        "development_weighted_loss": 0.1824260779875986
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0,
+        "development_macro_ba": 0.4673739685969749,
+        "development_mean_cost": 3.1525540727105383,
+        "development_weighted_loss": 0.1833420160504204
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.4673739685969749,
+        "development_mean_cost": 3.1525540727105383,
+        "development_weighted_loss": 0.1833420160504204
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.45968459891879404,
+        "development_mean_cost": 2.355959502991256,
+        "development_weighted_loss": 0.1872454037690384
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0,
+        "development_macro_ba": 0.4568436898278849,
+        "development_mean_cost": 2.3313391624482285,
+        "development_weighted_loss": 0.18731123748464187
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.46157853831273343,
+        "development_mean_cost": 2.310400368154625,
+        "development_weighted_loss": 0.18692220338002266
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0,
+        "development_macro_ba": 0.4819438556195401,
+        "development_mean_cost": 1.8354809019788312,
+        "development_weighted_loss": 0.18816283940995418
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.4819438556195401,
+        "development_mean_cost": 1.8354809019788312,
+        "development_weighted_loss": 0.18816283940995418
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0,
+        "development_macro_ba": 0.4795879446865015,
+        "development_mean_cost": 1.4139438564196962,
+        "development_weighted_loss": 0.19488895044357593
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0,
+        "development_macro_ba": 0.3804607626416137,
+        "development_mean_cost": 0.9139438564196962,
+        "development_weighted_loss": 0.21107072710929395
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0,
+        "development_macro_ba": 0.3804607626416137,
+        "development_mean_cost": 0.9139438564196962,
+        "development_weighted_loss": 0.21107072710929395
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      }
+    ],
+    "fixed_order_selective": [
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0,
+        "development_macro_ba": 0.4634878591721856,
+        "development_mean_cost": 5.622641509433962,
+        "development_weighted_loss": 0.18438931916420712
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0,
+        "development_macro_ba": 0.46490831371764013,
+        "development_mean_cost": 5.3462954440865165,
+        "development_weighted_loss": 0.1842167466837653
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.46147938603684213,
+        "development_mean_cost": 4.534514496088357,
+        "development_weighted_loss": 0.18473223987532347
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0,
+        "development_macro_ba": 0.46147938603684213,
+        "development_mean_cost": 4.534514496088357,
+        "development_weighted_loss": 0.18473223987532347
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0,
+        "development_macro_ba": 0.46147938603684213,
+        "development_mean_cost": 4.534514496088357,
+        "development_weighted_loss": 0.18473223987532347
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0,
+        "development_macro_ba": 0.46147938603684213,
+        "development_mean_cost": 4.534514496088357,
+        "development_weighted_loss": 0.18473223987532347
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0,
+        "development_macro_ba": 0.459609061847316,
+        "development_mean_cost": 4.1173492867004144,
+        "development_weighted_loss": 0.18472556712602184
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.459609061847316,
+        "development_mean_cost": 4.1173492867004144,
+        "development_weighted_loss": 0.18472556712602184
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0,
+        "development_macro_ba": 0.4581886073018614,
+        "development_mean_cost": 4.036815462494247,
+        "development_weighted_loss": 0.18452572461275685
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0,
+        "development_macro_ba": 0.4581886073018614,
+        "development_mean_cost": 4.036815462494247,
+        "development_weighted_loss": 0.18452572461275685
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0,
+        "development_macro_ba": 0.45908290360839177,
+        "development_mean_cost": 3.7027151403589507,
+        "development_weighted_loss": 0.18559747771742058
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0,
+        "development_macro_ba": 0.4522250482467957,
+        "development_mean_cost": 3.2733548090197884,
+        "development_weighted_loss": 0.18662846410053688
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.4709065440559511,
+        "development_mean_cost": 2.824206166589968,
+        "development_weighted_loss": 0.18529180657379873
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.45968459891879404,
+        "development_mean_cost": 2.3672342383801195,
+        "development_weighted_loss": 0.1872454037690384
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0,
+        "development_macro_ba": 0.45921111407030923,
+        "development_mean_cost": 2.349976990335941,
+        "development_weighted_loss": 0.187209824180759
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.45779065952485465,
+        "development_mean_cost": 2.339852738150023,
+        "development_weighted_loss": 0.18738239666120077
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0,
+        "development_macro_ba": 0.4511618716460668,
+        "development_mean_cost": 2.285780027611597,
+        "development_weighted_loss": 0.18772221616112897
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0,
+        "development_macro_ba": 0.46301597498953184,
+        "development_mean_cost": 1.5501610676484123,
+        "development_weighted_loss": 0.1956919473191831
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0,
+        "development_macro_ba": 0.45686067195922875,
+        "development_mean_cost": 1.5,
+        "development_weighted_loss": 0.1956949314136839
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0,
+        "development_macro_ba": 0.35773348991434095,
+        "development_mean_cost": 1.0,
+        "development_weighted_loss": 0.21187670807940195
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      }
+    ],
+    "conservative_selective": [
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0.25,
+        "development_macro_ba": 0.46145577083242895,
+        "development_mean_cost": 5.256787850897377,
+        "development_weighted_loss": 0.18461719155502895
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0.25,
+        "development_macro_ba": 0.46145577083242895,
+        "development_mean_cost": 4.82604693971468,
+        "development_weighted_loss": 0.18461719155502895
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0.25,
+        "development_macro_ba": 0.45958544664290274,
+        "development_mean_cost": 4.418315692590888,
+        "development_weighted_loss": 0.1849623365159125
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0.25,
+        "development_macro_ba": 0.45958544664290274,
+        "development_mean_cost": 4.418315692590888,
+        "development_weighted_loss": 0.1849623365159125
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4600589314913876,
+        "development_mean_cost": 4.3580303727565575,
+        "development_weighted_loss": 0.18481170860733856
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0.25,
+        "development_macro_ba": 0.45881204869837017,
+        "development_mean_cost": 3.9401748734468476,
+        "development_weighted_loss": 0.18468998753774238
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0.25,
+        "development_macro_ba": 0.45881204869837017,
+        "development_mean_cost": 3.907501150483203,
+        "development_weighted_loss": 0.18450378004088902
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4583385638498853,
+        "development_mean_cost": 3.9003681546249425,
+        "development_weighted_loss": 0.18456130420103628
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4578650790014005,
+        "development_mean_cost": 3.878278877128394,
+        "development_weighted_loss": 0.18452572461275685
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4578650790014005,
+        "development_mean_cost": 3.878278877128394,
+        "development_weighted_loss": 0.18452572461275685
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4528484896433045,
+        "development_mean_cost": 3.119880349746894,
+        "development_weighted_loss": 0.18679272702552246
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4528484896433045,
+        "development_mean_cost": 3.119880349746894,
+        "development_weighted_loss": 0.18679272702552246
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0.25,
+        "development_macro_ba": 0.44100310310963864,
+        "development_mean_cost": 2.6576161988034976,
+        "development_weighted_loss": 0.18876826879262998
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0.25,
+        "development_macro_ba": 0.44195007280660836,
+        "development_mean_cost": 2.6550851357570178,
+        "development_weighted_loss": 0.18865322047233546
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4568436898278849,
+        "development_mean_cost": 2.3313391624482285,
+        "development_weighted_loss": 0.18731123748464187
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4738891443733395,
+        "development_mean_cost": 2.1946617579383343,
+        "development_weighted_loss": 0.18691623519102096
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4819438556195401,
+        "development_mean_cost": 1.8354809019788312,
+        "development_weighted_loss": 0.18816283940995418
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4757885525892371,
+        "development_mean_cost": 1.7903819604233777,
+        "development_weighted_loss": 0.18816582350445504
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0.25,
+        "development_macro_ba": 0.4795879446865015,
+        "development_mean_cost": 1.4139438564196962,
+        "development_weighted_loss": 0.19488895044357593
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0.25,
+        "development_macro_ba": 0.3804607626416137,
+        "development_mean_cost": 0.9139438564196962,
+        "development_weighted_loss": 0.21107072710929395
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.25,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4587884334939569,
+        "development_mean_cost": 4.96134376438104,
+        "development_weighted_loss": 0.18474054943077972
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4581649920974482,
+        "development_mean_cost": 4.348596410492407,
+        "development_weighted_loss": 0.18485559775107424
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4581649920974482,
+        "development_mean_cost": 4.346985734008284,
+        "development_weighted_loss": 0.18485559775107424
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4581649920974482,
+        "development_mean_cost": 4.314312011044639,
+        "development_weighted_loss": 0.18466939025422083
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45722983000268513,
+        "development_mean_cost": 3.889783709157846,
+        "development_weighted_loss": 0.1844901450244774
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45675634515420027,
+        "development_mean_cost": 3.8676944316612976,
+        "development_weighted_loss": 0.18445456543619798
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45675634515420027,
+        "development_mean_cost": 3.864242982052462,
+        "development_weighted_loss": 0.18445456543619798
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45675634515420027,
+        "development_mean_cost": 3.864242982052462,
+        "development_weighted_loss": 0.18445456543619798
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 0.5,
+        "development_macro_ba": 0.45675634515420027,
+        "development_mean_cost": 3.864242982052462,
+        "development_weighted_loss": 0.18445456543619798
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4525131537406369,
+        "development_mean_cost": 3.111826967326277,
+        "development_weighted_loss": 0.1864558916200951
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4525131537406369,
+        "development_mean_cost": 3.111826967326277,
+        "development_weighted_loss": 0.1864558916200951
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4525131537406369,
+        "development_mean_cost": 3.10147261849977,
+        "development_weighted_loss": 0.1863627878716684
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 0.5,
+        "development_macro_ba": 0.43721522432175985,
+        "development_mean_cost": 2.592959042797975,
+        "development_weighted_loss": 0.19071812204863517
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 0.5,
+        "development_macro_ba": 0.43721522432175985,
+        "development_mean_cost": 2.592959042797975,
+        "development_weighted_loss": 0.19071812204863517
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 0.5,
+        "development_macro_ba": 0.43721522432175985,
+        "development_mean_cost": 2.592959042797975,
+        "development_weighted_loss": 0.19071812204863517
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 0.5,
+        "development_macro_ba": 0.46047412410991495,
+        "development_mean_cost": 2.151173492867004,
+        "development_weighted_loss": 0.189667144639359
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4757885525892371,
+        "development_mean_cost": 1.7903819604233777,
+        "development_weighted_loss": 0.18816582350445504
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4757885525892371,
+        "development_mean_cost": 1.7903819604233777,
+        "development_weighted_loss": 0.18816582350445504
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 0.5,
+        "development_macro_ba": 0.4795879446865015,
+        "development_mean_cost": 1.4139438564196962,
+        "development_weighted_loss": 0.19488895044357593
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 0.5,
+        "development_macro_ba": 0.3804607626416137,
+        "development_mean_cost": 0.9139438564196962,
+        "development_weighted_loss": 0.21107072710929395
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 0.5,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 0,
+        "lambda": 0.0,
+        "gamma": 1,
+        "development_macro_ba": 0.4578414637969872,
+        "development_mean_cost": 4.345144960883571,
+        "development_weighted_loss": 0.18601760883735116
+      },
+      {
+        "point": 1,
+        "lambda": 0.0001,
+        "gamma": 1,
+        "development_macro_ba": 0.4562828603057154,
+        "development_mean_cost": 3.785780027611597,
+        "development_weighted_loss": 0.1861879570680257
+      },
+      {
+        "point": 2,
+        "lambda": 0.00013593563908785255,
+        "gamma": 1,
+        "development_macro_ba": 0.4562828603057154,
+        "development_mean_cost": 3.785780027611597,
+        "development_weighted_loss": 0.1861879570680257
+      },
+      {
+        "point": 3,
+        "lambda": 0.00018478497974222906,
+        "gamma": 1,
+        "development_macro_ba": 0.4562828603057154,
+        "development_mean_cost": 3.785780027611597,
+        "development_weighted_loss": 0.1861879570680257
+      },
+      {
+        "point": 4,
+        "lambda": 0.00025118864315095795,
+        "gamma": 1,
+        "development_macro_ba": 0.4562828603057154,
+        "development_mean_cost": 3.785780027611597,
+        "development_weighted_loss": 0.1861879570680257
+      },
+      {
+        "point": 5,
+        "lambda": 0.0003414548873833601,
+        "gamma": 1,
+        "development_macro_ba": 0.4562828603057154,
+        "development_mean_cost": 3.785780027611597,
+        "development_weighted_loss": 0.1861879570680257
+      },
+      {
+        "point": 6,
+        "lambda": 0.00046415888336127773,
+        "gamma": 1,
+        "development_macro_ba": 0.4562828603057154,
+        "development_mean_cost": 3.785780027611597,
+        "development_weighted_loss": 0.1861879570680257
+      },
+      {
+        "point": 7,
+        "lambda": 0.000630957344480193,
+        "gamma": 1,
+        "development_macro_ba": 0.452039668892152,
+        "development_mean_cost": 3.033364012885412,
+        "development_weighted_loss": 0.18818928325192286
+      },
+      {
+        "point": 8,
+        "lambda": 0.0008576958985908946,
+        "gamma": 1,
+        "development_macro_ba": 0.4506192143466975,
+        "development_mean_cost": 3.015646571560055,
+        "development_weighted_loss": 0.18836185573236464
+      },
+      {
+        "point": 9,
+        "lambda": 0.001165914401179831,
+        "gamma": 1,
+        "development_macro_ba": 0.4506192143466975,
+        "development_mean_cost": 3.015646571560055,
+        "development_weighted_loss": 0.18836185573236464
+      },
+      {
+        "point": 10,
+        "lambda": 0.001584893192461114,
+        "gamma": 1,
+        "development_macro_ba": 0.4506192143466975,
+        "development_mean_cost": 3.015646571560055,
+        "development_weighted_loss": 0.18836185573236464
+      },
+      {
+        "point": 11,
+        "lambda": 0.002154434690031882,
+        "gamma": 1,
+        "development_macro_ba": 0.43721522432175985,
+        "development_mean_cost": 2.592959042797975,
+        "development_weighted_loss": 0.19071812204863517
+      },
+      {
+        "point": 12,
+        "lambda": 0.0029286445646252374,
+        "gamma": 1,
+        "development_macro_ba": 0.43721522432175985,
+        "development_mean_cost": 2.592959042797975,
+        "development_weighted_loss": 0.19071812204863517
+      },
+      {
+        "point": 13,
+        "lambda": 0.003981071705534973,
+        "gamma": 1,
+        "development_macro_ba": 0.43721522432175985,
+        "development_mean_cost": 2.592959042797975,
+        "development_weighted_loss": 0.19071812204863517
+      },
+      {
+        "point": 14,
+        "lambda": 0.0054116952654646375,
+        "gamma": 1,
+        "development_macro_ba": 0.4296394667460023,
+        "development_mean_cost": 2.523699953980672,
+        "development_weighted_loss": 0.1907074711267244
+      },
+      {
+        "point": 15,
+        "lambda": 0.007356422544596414,
+        "gamma": 1,
+        "development_macro_ba": 0.4296394667460023,
+        "development_mean_cost": 2.523699953980672,
+        "development_weighted_loss": 0.1907074711267244
+      },
+      {
+        "point": 16,
+        "lambda": 0.01,
+        "gamma": 1,
+        "development_macro_ba": 0.4595271544129453,
+        "development_mean_cost": 2.136447307869305,
+        "development_weighted_loss": 0.18959598546280015
+      },
+      {
+        "point": 17,
+        "lambda": 0.013593563908785255,
+        "gamma": 1,
+        "development_macro_ba": 0.46195876535519453,
+        "development_mean_cost": 1.7903819604233777,
+        "development_weighted_loss": 0.19468913748987732
+      },
+      {
+        "point": 18,
+        "lambda": 0.018478497974222907,
+        "gamma": 1,
+        "development_macro_ba": 0.4795879446865015,
+        "development_mean_cost": 1.4139438564196962,
+        "development_weighted_loss": 0.19488895044357593
+      },
+      {
+        "point": 19,
+        "lambda": 0.025118864315095794,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 20,
+        "lambda": 0.034145488738336005,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 21,
+        "lambda": 0.046415888336127774,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 22,
+        "lambda": 0.0630957344480193,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 23,
+        "lambda": 0.08576958985908938,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 24,
+        "lambda": 0.11659144011798311,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 25,
+        "lambda": 0.15848931924611143,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 26,
+        "lambda": 0.21544346900318845,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 27,
+        "lambda": 0.29286445646252374,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 28,
+        "lambda": 0.3981071705534973,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 29,
+        "lambda": 0.5411695265464638,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 30,
+        "lambda": 0.7356422544596414,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 31,
+        "lambda": 1.0,
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      },
+      {
+        "point": 32,
+        "lambda": "infinity",
+        "gamma": 1,
+        "development_macro_ba": 0.0,
+        "development_mean_cost": 0.0,
+        "development_weighted_loss": 0.25
+      }
+    ]
+  },
+  "data_sha256": "6dd0ce4be0d9ca83b8df525d0048d44df44c140fd7ad865bcb07348be888cb9b",
+  "frozen_ids_sha256": "a2121c9e403778dc5de146bbada889d8afb348837b31fd5d774dad950126c98f",
+  "selection_used_test_outcomes": false
+}

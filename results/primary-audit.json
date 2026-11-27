@@ -1,0 +1,48 @@
+{
+  "items": 4306,
+  "budget": 2,
+  "changed_paths": 1807,
+  "changed_predictions": 42,
+  "fixes": 23,
+  "regressions": 19,
+  "nominal_fixed_identical_prediction_and_path": true,
+  "path_counts": {
+    "nominal": [
+      {
+        "judges": [
+          5,
+          4
+        ],
+        "items": 3468
+      },
+      {
+        "judges": [
+          5
+        ],
+        "items": 838
+      }
+    ],
+    "conservative": [
+      {
+        "judges": [
+          5,
+          6
+        ],
+        "items": 1807
+      },
+      {
+        "judges": [
+          5,
+          4
+        ],
+        "items": 1661
+      },
+      {
+        "judges": [
+          5
+        ],
+        "items": 838
+      }
+    ]
+  }
+}
