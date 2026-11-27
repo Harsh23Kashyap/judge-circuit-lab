@@ -16,13 +16,13 @@ Observed through the official PageSpeed Insights UI on 28 November 2026 at 03:59
 
 | Device | Performance | Accessibility | Best practices | SEO | FCP | LCP | TBT | CLS | Speed Index |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Mobile](https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-judge-circuit-lab/ebint53rwp9up0kgld6hk9?form_factor=mobile) | 100 |100| 100 |100| 1.0 s |1.0s| 40 ms |0.035| 2.4 s |
-| [Desktop](https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-judge-circuit-lab/ebint53rwp9up0kgld6hk9?form_factor=desktop) | 100 |100| 100 |100| 0.3 s |0.3s| 20 ms |0| 0.4 s |
+| [Mobile](https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-judge-circuit-lab/ebint53rwp9up0kgld6hk9?form_factor=mobile) | 100 | 100 | 100 | 100 | 1.0 s | 1.0 s | 40 ms | 0.035 | 2.4 s |
+| [Desktop](https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-judge-circuit-lab/ebint53rwp9up0kgld6hk9?form_factor=desktop) | 100 | 100 | 100 | 100 | 0.3 s | 0.3 s | 20 ms | 0 | 0.4 s |
 
 The table preserves the rounded values displayed in the report. Mobile uses an emulated Moto G Power / Slow 4G; desktop uses the service's custom throttling. Both are initial-load, single-page laboratory measurements. There is no CrUX field data for this new site, and scores may vary across runs.
 
 Unscored diagnostics remain: a 222 KiB cache-lifetime opportunity on the static host, one long main-thread task and one non-composited animated SVG element. The one-shot circuit illustration is purposefully small; these diagnostics do not imply a zero-cost animation or a field performance guarantee. GitHub Pages controls response cache headers.
 
-Automated accessibility100 does not replace manual testing. Local axe reports 0 violations and 42 passes, with 115 SVG/contrast nodes still requiring scoped manual review. Main text token combinations measure at least 4.976:1, and all figures have exact named tables. A native VoiceOver speech session and every inherited formatting command were not performed.
+Automated accessibility 100 does not replace manual testing. Local axe reports 0 violations and 42 passes, with 115 SVG/contrast nodes still requiring scoped manual review. Main text token combinations measure at least 4.976:1, and all figures have exact named tables. A native VoiceOver speech session and every inherited formatting command were not performed.
 
 No professor message was sent, and no private tracker, resume, application draft, correspondence, source paper, gated data or authentication material was published.
