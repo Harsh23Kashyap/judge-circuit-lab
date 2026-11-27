@@ -33,4 +33,4 @@ Axe-core4.10.3, WCAG2A/2AA/2.1AA plus best-practice: final scan **0 violations,4
 
 ## Evidence boundaries
 
-Private screenshots and scan/control records are under `Professor-Outreach/analysis/flavio-qa-2026-11-28`; the parent's native-phone screenshot is in ignored `website/qa/screenshots`. None is bundled publicly. No headless browser, Playwright/Puppeteer process or CDP driver was used outside CUA. Hosted performance and publication evidence are recorded in ../DELIVERY.md and ../results/quality.json after observation.
+Private screenshots and scan/control records are under `Professor-Outreach/analysis/flavio-qa-2026-11-28`; the parent's native-phone screenshot is in ignored `website/qa/screenshots`. None is bundled publicly. No headless browser, Playwright/Puppeteer process or CDP driver was used outside CUA. Hosted performance and publication evidence are recorded in ../DELIVERY.md and ../results/quality.json: official PSI mobile and desktop each score100 in performance/accessibility/best practices/SEO for implementation4f128d9. The report retains the unscored diagnostics and manual gaps.

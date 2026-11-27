@@ -14,3 +14,5 @@ The paper's authors report seven-dataset classifier frontiers, neural prompt-con
 The full source files for neural training, live collection, embedding, plotting, other dataset loaders and vendored baseline implementations were not exhaustively read or run. They are excluded from the claimed selected-source reading and from our reproduction claim. The external repository's AGENTS.md is not used as authorization for actions in this project.
 
 Paper PDF SHA-256: `117bbe5f25672a24967820bb0d676901b46dba875c7f705438ea86cd7f0419a5`. Its local PDF/text reading copies and the cloned source repository will be excluded from publication. The MIT source license identifies Hadi Khalaf (2026); any adapted algorithm code must preserve attribution. The public dataset is declared Apache-2.0. The source projection does not include separate generator raw files, so the full upstream generator-row consistency check is not claimed.
+
+Figures were read through extracted labels and captions. The full-text coverage claim does not mean every figure received a separate visual-page inspection.

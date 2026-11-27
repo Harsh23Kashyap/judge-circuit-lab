@@ -26,7 +26,40 @@
   "native_speech_tested": false,
   "all_rich_text_commands_tested": false,
   "performance": {
-    "status": "not yet observed on hosted site"
+    "status": "observed",
+    "source": "Official PageSpeed Insights UI via CUA Chrome",
+    "reported_at": "2026-11-28T03:59:20+05:30",
+    "lighthouse_version": "13.6.0",
+    "report_url": "https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-judge-circuit-lab/ebint53rwp9up0kgld6hk9",
+    "mobile": {
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "fcp_seconds": 1.0,
+      "lcp_seconds": 1.0,
+      "tbt_ms": 40,
+      "cls": 0.035,
+      "speed_index_seconds": 2.4
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "fcp_seconds": 0.3,
+      "lcp_seconds": 0.3,
+      "tbt_ms": 20,
+      "cls": 0,
+      "speed_index_seconds": 0.4
+    },
+    "values": "rounded report display values",
+    "field_data_available": false,
+    "unscored_diagnostics": {
+      "cache_lifetime_estimated_savings_kib": 222,
+      "long_main_thread_tasks": 1,
+      "non_composited_animated_elements": 1
+    }
   },
   "artifact_sha256": {
     "website/app.js": "db91b8b0bcf0bf197b6abfb2eba0028330adaa56d613e54a5724b4fe11bf7d31",
@@ -35,5 +68,10 @@
     "website/editor.html": "b0cf2e6adb28773342be7485171fa0a3ada36996f88a1ebe726f4ece1f8101e7",
     "results/summary.json": "55157a5300ac2acc871f8cdd1d2bd13ebae01551dccc12666b02874622b97553",
     "results/test-predictions.json": "271fa533648fbc47581d3d31ca7c1f3110d69836ea3930eb2d927642797b6c68"
-  }
+  },
+  "implementation_commit": "4f128d9c819247bed314324e9ab16f554d23a8a0",
+  "ci_run_url": "https://github.com/Harsh23Kashyap/judge-circuit-lab/actions/runs/46076784889",
+  "ci_conclusion": "success",
+  "hosted_url": "https://harsh23kashyap.github.io/judge-circuit-lab/",
+  "outreach_sent": false
 }

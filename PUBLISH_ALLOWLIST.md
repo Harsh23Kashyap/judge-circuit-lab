@@ -1,6 +1,6 @@
 # Public delivery boundary
 
-Proposed repository: Harsh23Kashyap/judge-circuit-lab. Proposed Pages URL: https://harsh23kashyap.github.io/judge-circuit-lab/. Publication awaits parent review; these are destinations, not proof of deployment.
+Published repository: Harsh23Kashyap/judge-circuit-lab. Pages: https://harsh23kashyap.github.io/judge-circuit-lab/. The explicit public boundary was reviewed before publication; delivery and CI evidence are in DELIVERY.md.
 
 Publish only this project's own implementation, bounded source metadata, numerical derived data, saved results, study documentation, licences, static application and delivery workflow:
 
