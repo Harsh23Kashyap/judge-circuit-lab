@@ -11,6 +11,6 @@ export function packet(data,id,disposition,notes=''){
  const item=data.cases.find(item=>item.row.id===id);
  if(!item||!dispositions.includes(disposition))throw Error('Choose a saved case and review disposition.');
  return {schema:'paired-judge-review-v2',scope:'Saved primary paths against a programmatic reference; no new judge call or human correctness guarantee',case_id:id,criterion:item.row.task,generator:item.row.generator,difficulty:item.row.difficulty,programmatic_reference:item.row.label,comparison:category(item),policies:['nominal','fixed_order','conservative'].map(method=>{
-  const o=item.outputs[method+'@2'];return {method,prediction:o.prediction,verdict_units:o.cost,nominal_posterior:o.posterior,observed_path:o.path.map(judge=>({judge_index:judge,judge_name:data.summary.judges[judge],saved_verdict:item.row.answers[judge]}))};
+  const o=item.outputs[method+'@2'];return {method,prediction:o.prediction,verdict_units:o.cost,nominal_label1_posterior:o.posterior,observed_path:o.path.map(judge=>({judge_index:judge,judge_name:data.summary.judges[judge],saved_verdict:item.row.answers[judge]}))};
  }),reviewer_disposition:disposition,notes};
 }
