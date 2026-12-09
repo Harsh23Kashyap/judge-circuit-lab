@@ -1,0 +1,10 @@
+{
+  "baseline": "5d8a7df883a929fbea265494cde9a2cb87a00fe8",
+  "workflow": ".github/workflows/presentation-refresh.yml",
+  "files": {
+    "ui-src/template.html": {
+      "before": "0344046ac7f8663ae2c6bae714dc00fa0b0063dafbf78355d58b158f2a5630b2",
+      "after": "304e323a6f6417286913bafc511655ee9a1652e3eccbc79847973b586e3b5d0c"
+    }
+  }
+}
