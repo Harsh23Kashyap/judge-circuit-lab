@@ -5,6 +5,10 @@
     "ui-src/template.html": {
       "before": "0344046ac7f8663ae2c6bae714dc00fa0b0063dafbf78355d58b158f2a5630b2",
       "after": "304e323a6f6417286913bafc511655ee9a1652e3eccbc79847973b586e3b5d0c"
+    },
+    "README.md": {
+      "before": "5607eb312a2b2beadb5095620135c92fccbd67cd763cb5bf0593f05d9e04f1b5",
+      "after": "fc0bb90bacfffa9127f725b6e389b0b922fcefab9f8159cf29ab25e14cd5ba48"
     }
   },
   "requires_original_git_head": true

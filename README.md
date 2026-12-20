@@ -20,6 +20,9 @@ The application shows 120 metadata-stratified examples plus all 42 primary predi
 
 Python 3.11. No GPU, credentials, paid API or live judge is required to reproduce the saved-data study.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
