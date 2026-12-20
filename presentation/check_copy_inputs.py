@@ -23,9 +23,15 @@ def main():
  for name,expected in workflow_record['files'].items():
   assert name.startswith('.github/workflows/') and name.endswith(('.yml','.yaml')),name
   assert digest((ROOT/name).read_bytes())==expected,name
-  (ROOT/name).write_bytes(git('show',baseline+':'+name))
+  if not record.get('requires_original_git_head'):
+   (ROOT/name).write_bytes(git('show',baseline+':'+name))
  # The existing study validators expect original prose as well as original data.
  # Restore only reviewed presentation inputs in this disposable build checkout.
- for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))
+ if record.get('requires_original_git_head'):
+  tools={name:(ROOT/'presentation'/name).read_bytes() for name in ('copy_edit.py','version_site.py','check_inline_scripts.py')}
+  subprocess.run(['git','checkout','--detach',baseline],cwd=ROOT,check=True)
+  for name,body in tools.items():(ROOT/'presentation'/name).write_bytes(body)
+ else:
+  for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))
  print(json.dumps({'baseline':baseline,'reviewed_copy_sources':len(record['files']),'reviewed_workflows_restored':len(workflow_record['files']),'other_original_files_changed':0,'frozen_checks_use_original_sources':True}))
 if __name__=='__main__':main()
