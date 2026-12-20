@@ -28,9 +28,10 @@ def main():
  # The existing study validators expect original prose as well as original data.
  # Restore only reviewed presentation inputs in this disposable build checkout.
  if record.get('requires_original_git_head'):
-  tools={name:(ROOT/'presentation'/name).read_bytes() for name in ('copy_edit.py','version_site.py','check_inline_scripts.py')}
+  tool_paths=re.findall(r'python3?\s+(presentation/[A-Za-z0-9_]+\.py)',(ROOT/record['workflow']).read_text())
+  tools={name:(ROOT/name).read_bytes() for name in tool_paths}
   subprocess.run(['git','checkout','--detach',baseline],cwd=ROOT,check=True)
-  for name,body in tools.items():(ROOT/'presentation'/name).write_bytes(body)
+  for name,body in tools.items():(ROOT/name).write_bytes(body)
  else:
   for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))
  print(json.dumps({'baseline':baseline,'reviewed_copy_sources':len(record['files']),'reviewed_workflows_restored':len(workflow_record['files']),'other_original_files_changed':0,'frozen_checks_use_original_sources':True}))
