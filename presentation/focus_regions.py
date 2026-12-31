@@ -1,4 +1,4 @@
-"""Make the original study's wide figures reachable with a keyboard."""
+"""Apply keyboard and label-readability fixes to the original study figures."""
 from pathlib import Path
 from html.parser import HTMLParser
 import hashlib,json,re,sys
@@ -20,10 +20,24 @@ class FocusRegions(HTMLParser):
   self.feed(self.source);text=self.source
   for start,extra in reversed(self.edits):text=text[:start]+extra+text[start:]
   return text
+label_halo = """<style>
+.circuit-labels .edge-label {
+  paint-order: stroke fill;
+  stroke: var(--paper);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+</style>"""
 count=0
+diagrams=0
 for p in root.rglob('*.html'):
  parser=FocusRegions(p.read_text());new=parser.edited()
- if parser.edits:p.write_text(new);count+=len(parser.edits)
+ if '<g class="circuit-labels"' in new and label_halo not in new:
+  assert '</head>' in new
+  new=new.replace('</head>',label_halo+'\n</head>',1)
+  diagrams+=1
+ if new!=parser.source:p.write_text(new)
+ count+=len(parser.edits)
 for p in sorted(root.rglob('*manifest*.json'),key=lambda p:len(p.parts),reverse=True):
  try:outer=json.loads(p.read_text());data=outer.get('files',outer)
  except Exception:continue
@@ -32,4 +46,5 @@ for p in sorted(root.rglob('*manifest*.json'),key=lambda p:len(p.parts),reverse=
  for name in data:data[name]=hashlib.sha256((p.parent/name).read_bytes()).hexdigest()
  p.write_text(json.dumps(outer,indent=2)+'\n')
 assert count>0,'No matching original figures'
-print('Keyboard focus added to',count,'wide figures; records and calculation scripts unchanged.')
+assert diagrams>0,'No matching circuit diagrams'
+print(f'Keyboard focus added to {count} wide figures and label contrast improved on {diagrams} circuit pages.')
