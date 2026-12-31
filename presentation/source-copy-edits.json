@@ -8,7 +8,9 @@
     },
     "README.md": {
       "before": "5607eb312a2b2beadb5095620135c92fccbd67cd763cb5bf0593f05d9e04f1b5",
-      "after": "fc0bb90bacfffa9127f725b6e389b0b922fcefab9f8159cf29ab25e14cd5ba48"
+      "after": "4f5f0e8209f8ff29319889d42749c3139a7e1c48aa534468547c909b3acd06a7",
+      "website_navigation": "[Original study website](https://harsh23kashyap.github.io/judge-circuit-lab/) \u00b7 [Interactive review](https://harsh23kashyap.github.io/judge-circuit-lab/upgraded/)",
+      "before_navigation": "fc0bb90bacfffa9127f725b6e389b0b922fcefab9f8159cf29ab25e14cd5ba48"
     }
   },
   "requires_original_git_head": true

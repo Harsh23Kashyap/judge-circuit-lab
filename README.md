@@ -1,5 +1,7 @@
 # Judge Circuit Lab
 
+[Original study website](https://harsh23kashyap.github.io/judge-circuit-lab/) · [Interactive review](https://harsh23kashyap.github.io/judge-circuit-lab/upgraded/)
+
 A reduced CPU study of the finite query/stop idea in [Circuits of LLM Classifiers](https://arxiv.org/abs/2610.30076), with a conservative empirical extension and an interactive saved-path application.
 
 At the predeclared mean budget of 2 recorded verdicts, the conservative circuit moves macro balanced accuracy from **76.119% to 76.278%**, and the worst eligible criterion-by-difficulty slice from **65.271% to 65.776%**. Both use **1.8054** mean verdict units. The extension **misses the frozen +1 percentage point worst-slice target**, and both paired bootstrap intervals include zero. This is a bounded negative result, not evidence of a reliable improvement.
