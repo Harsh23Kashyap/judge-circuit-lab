@@ -28,6 +28,21 @@ label_halo = """<style>
   stroke-linejoin: round;
 }
 </style>"""
+keyboard_pan = """<script id="study-horizontal-scroll">
+document.addEventListener('keydown', (event) => {
+  const region = event.target;
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+      || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
+  if (!(region instanceof HTMLElement)
+      || !region.matches(':is(.chart-frame,.chart-scroll,#path-region)[tabindex="0"]')
+      || region.scrollWidth <= region.clientWidth + 1) return;
+
+  const previous = region.scrollLeft;
+  const step = Math.max(40, Math.floor(region.clientWidth / 4));
+  region.scrollBy({left: event.key === 'ArrowRight' ? step : -step, behavior: 'instant'});
+  if (region.scrollLeft !== previous) event.preventDefault();
+});
+</script>"""
 count=0
 diagrams=0
 for p in root.rglob('*.html'):
@@ -36,6 +51,10 @@ for p in root.rglob('*.html'):
   assert '</head>' in new
   new=new.replace('</head>',label_halo+'\n</head>',1)
   diagrams+=1
+ if parser.edits:
+  assert '</body>' in new
+  before,after=new.rsplit('</body>',1)
+  new=before+keyboard_pan+'\n</body>'+after
  if new!=parser.source:p.write_text(new)
  count+=len(parser.edits)
 for p in sorted(root.rglob('*manifest*.json'),key=lambda p:len(p.parts),reverse=True):
@@ -47,4 +66,4 @@ for p in sorted(root.rglob('*manifest*.json'),key=lambda p:len(p.parts),reverse=
  p.write_text(json.dumps(outer,indent=2)+'\n')
 assert count>0,'No matching original figures'
 assert diagrams>0,'No matching circuit diagrams'
-print(f'Keyboard focus added to {count} wide figures and label contrast improved on {diagrams} circuit pages.')
+print(f'Keyboard focus and horizontal panning added to {count} wide figures and label contrast improved on {diagrams} circuit pages.')
