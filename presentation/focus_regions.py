@@ -59,7 +59,7 @@ def replace_once(source, old, new):
  assert source.count(old)==1, f'Expected one replay anchor: {old[:80]!r}'
  return source.replace(old,new,1)
 
-def patch_replay(html, app):
+def patch_path_accessibility(html, app):
  html=replace_once(
      html,
      '<output id="step-status"></output>',
@@ -71,6 +71,33 @@ def patch_replay(html, app):
  html=before+'id="path-explanation"'+replace_once(attributes,'aria-live="polite"','')+'>'+remaining
 
  js=app.read_text()
+ js=replace_once(js, '''  function button(label, pressed, action) {
+    const node = document.createElement("button");
+    node.type = "button";''', '''  function replaceButtons(container, ...buttons) {
+    const active = document.activeElement;
+    const key = container.contains(active) ? active.dataset.focusKey : undefined;
+    const top = container.scrollTop;
+    container.replaceChildren(...buttons);
+    const replacement = buttons.find((button) => button.dataset.focusKey === key);
+    if (replacement) {
+      container.scrollTop = top;
+      replacement.focus({ preventScroll: true });
+    }
+  }
+  function button(label, pressed, action, key = label) {
+    const node = document.createElement("button");
+    node.type = "button";
+    node.dataset.focusKey = key;''')
+ for name in ('task-controls','method-controls','budget-controls','case-list'):
+  js=replace_once(js,f'    byId("{name}").replaceChildren(',f'    replaceButtons(byId("{name}"),')
+ js=replace_once(js, '''            renderCaseList();
+            renderPath();
+          },
+        );''', '''            renderCaseList();
+            renderPath();
+          },
+          item.row.id,
+        );''')
  js=replace_once(js, '  function renderPath() {', """  function announcePath(prefix = "") {
     const status = byId("path-announcement");
     if (!status) return;
@@ -141,7 +168,7 @@ for p in root.rglob('*.html'):
   new=new.replace('</head>',label_halo+'\n</head>',1)
   diagrams+=1
  if 'id="path-explanation"' in new and 'id="path-announcement"' not in new:
-  new=patch_replay(new,p.with_name('app.js'))
+  new=patch_path_accessibility(new,p.with_name('app.js'))
   replays+=1
  if parser.edits:
   assert '</body>' in new
