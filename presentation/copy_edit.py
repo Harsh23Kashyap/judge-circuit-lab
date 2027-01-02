@@ -135,12 +135,42 @@ def refine_review(page):
 
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
+def readable_circuit_path(html):
+    figure = re.search(r'(<svg\s+id="hero-circuit".*?</svg>)', html, re.S)
+    if not figure or 'class="phone-circuit-path"' in html:
+        return html
+
+    steps = """
+          <ol class="phone-circuit-path" aria-label="Illustrated path">
+            <li>Query judge 1. Observe <strong>1</strong>.</li>
+            <li>Follow that branch to judge 4. Observe <strong>0</strong>.</li>
+            <li>Stop with predicted label <strong>1</strong>.</li>
+          </ol>"""
+    style = """
+<style>
+.phone-circuit-path { display: none; }
+@media (max-width: 600px) {
+  #hero-circuit .circuit-labels { display: none; }
+  .phone-circuit-path {
+    display: grid;
+    gap: .3rem;
+    margin: .6rem 0;
+    padding-inline-start: 1.5rem;
+    font-size: 1rem;
+  }
+}
+</style>
+"""
+    html = html[:figure.end()] + steps + html[figure.end():]
+    return html.replace('</head>', style + '</head>', 1)
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site)
     assert (root/'index.html').is_file()
     changes=[]
     for path in sorted(root.rglob('*.html')):
-        old=path.read_text();new=CopyEditor(old).edited()
+        old=path.read_text();new=readable_circuit_path(CopyEditor(old).edited())
         if path.name == "index.html": new=refine_review(visible_focus(new))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
